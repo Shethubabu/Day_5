@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Smart Todo Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>Smart Todo Manager</h1>
+</header>
+
+<div class="tabs">
+  <button class="active" onclick="openTab('manager')">Task Manager</button>
+  <button onclick="openTab('progress')">In Progress</button>
+  <button onclick="openTab('pending')">Pending</button>
+  <button onclick="openTab('done')">Done</button>
+</div>
+<div id="chennaiWeather" class="chennai-weather"></div>
+
+<div class="container">
+  <div class="add-task">
+    <input id="taskInput" placeholder="Task name" />
+    <input type="datetime-local" id="dueInput" />
+    <button onclick="addTask()">Add Task</button>
+  </div>
+
+<div id="github" class="section"></div>
+</div>
+
+  <div id="manager" class="section active"></div>
+  <div id="progress" class="section"></div>
+  <div id="pending" class="section"></div>
+  <div id="done" class="section"></div>
+</div>
+<button class="weather-fab" onclick="showThreeCitiesWeather()">
+  
+</button>
+<div id="threeCitiesWeather" class="weather-modal"></div>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
